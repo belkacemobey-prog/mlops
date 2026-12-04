@@ -11,11 +11,11 @@ flavors:
     code: null
     pickled_model: model.pkl
     serialization_format: cloudpickle
-    sklearn_version: 1.9.1
+    sklearn_version: 1.8.0
     skops_trusted_types: null
 mlflow_version: 3.18.0
 model_id: null
-model_size_bytes: 163312
-model_uuid: 94f7033ee0274016b131ca7ec219b6ff
+model_size_bytes: 234257
+model_uuid: c0510520c0c14bacbb2b5c7b51e9e853
 prompts: null
-utc_time_created: '2026-11-26 21:31:14.448482'
+utc_time_created: '2026-12-04 08:27:41.122130'
