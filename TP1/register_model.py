@@ -2,7 +2,7 @@
 import mlflow
 from mlflow import MlflowClient
 
-# ===== 2. Se connecter à la base du TP3 =====
+# ===== 2. Se connecter à la base du TP3 =============
 mlflow.set_tracking_uri("sqlite:///mlflow.db")
 
 # ===== 3. Retrouver le meilleur run =====
